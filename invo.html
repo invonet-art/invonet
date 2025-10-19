@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download & Pricing - Invonet Prime</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f8f8f8; scroll-behavior: smooth; }
+        .container { width: 80%; margin: 0 auto; padding: 50px 0; text-align: center; }
+
+        .header { background-color: #ffffff; padding: 10px 50px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+        .logo { font-size: 20px; font-weight: bold; display: flex; align-items: center; }
+        .logo span { color: #f58220; margin-left: 5px; font-size: 24px; }
+        .logo-small-text { font-size: 10px; margin-left: 10px; color: #666; }
+        .utility-nav a { color: #004d99; text-decoration: none; margin-left: 15px; font-weight: 600; }
+        .main-nav { background-color: #ffffff; padding: 10px 50px; display: flex; align-items: center; }
+        .main-nav a, .nav-item { color: #333; text-decoration: none; margin-right: 30px; padding: 5px 0; font-weight: 500; cursor: pointer; position: relative; }
+        .download-btn { background-color: #f58220; color: white; padding: 8px 15px; border-radius: 5px; text-decoration: none; font-weight: bold; margin-left: 15px; }
+        .active-link { border-bottom: 2px solid #004d99; }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            min-width: 180px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            padding: 10px 0;
+            border-radius: 4px;
+            text-align: left;
+            top: 30px;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            margin: 0;
+            font-weight: normal;
+        }
+        .dropdown-content a:hover { background-color: #f1f1f1; }
+        .nav-item:hover .dropdown-content { display: block; }
+        .nav-item i { margin-left: 5px; font-size: 12px; }
+
+        h1 { font-size: 36px; margin-bottom: 50px; color: #333; }
+        .product-grid { display: flex; justify-content: center; gap: 40px; margin-bottom: 60px; }
+        .product-card { background-color: #ffffff; border: 1px solid #ddd; border-radius: 8px; padding: 30px 20px; width: 300px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); position: relative; }
+        .logo-small { font-size: 28px; font-weight: bold; color: #004d99; }
+        .logo-small span { font-size: 16px; margin-left: 5px; font-weight: normal; }
+        .version { font-size: 40px; font-weight: bold; color: #333; margin: 20px 0 10px 0; }
+        .edition-name { font-size: 18px; font-weight: 600; color: #004d99; margin-bottom: 10px; }
+        .description { font-size: 14px; color: #666; min-height: 50px; }
+        .download-button-card { background-color: #f58220; color: white; padding: 10px 30px; border-radius: 5px; text-decoration: none; display: inline-block; margin-top: 20px; font-weight: bold; cursor: pointer;}
+        .know-more { color: #004d99; text-decoration: none; font-weight: 600; display: block; margin-top: 10px; }
+
+        #pricing-section {
+            background-color: #e6f7ff;
+            padding: 80px 0;
+        }
+        .pricing-card-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .pricing-card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            width: 250px;
+            text-align: center;
+            border-top: 5px solid #004d99;
+        }
+        .pricing-card h3 {
+            color: #004d99;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .price {
+            font-size: 36px;
+            font-weight: bold;
+            color: #333;
+            margin: 15px 0;
+        }
+        .price small {
+            font-size: 16px;
+            color: #666;
+            font-weight: normal;
+            display: block;
+        }
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            text-align: left;
+        }
+        .features-list li {
+            padding: 8px 0;
+            border-bottom: 1px dotted #eee;
+            color: #555;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header">
+        <div class="logo">
+            <span style="color: #333; font-size: 20px;">Invonet</span> <span>Solutions</span>
+            <div class="logo-small-text">POWER OF SIMPLICITY</div>
+        </div>
+        <div class="utility-nav">
+            <a href="#" class="top-utility-links">InvonetPrime</a>
+            <a href="#" class="top-utility-links">InvonetCapital</a>
+            <a href="#" class="top-utility-links">InvonetEducation</a>
+            <a href="#" class="top-utility-links">InvonetEdge</a>
+        </div>
+    </div>
+
+    <div class="main-nav">
+        <div class="logo-nav" style="margin-right: 50px;">
+            <span style="color: #333;">Invonet</span><span style="color: #004d99;"> Prime</span>
+        </div>
+
+        <div class="nav-item">
+            Product <i class="fas fa-caret-down"></i>
+            <div class="dropdown-content">
+                <a href="#">Features Overview</a>
+                <a href="#">Version Updates</a>
+                <a href="#">Integrations</a>
+            </div>
+        </div>
+        
+        <a href="#pricing-section" class="active-link">Pricing</a>
+        
+        <div class="nav-item">
+            Community <i class="fas fa-caret-down"></i>
+            <div class="dropdown-content">
+                <a href="#">Forums & Q/A</a>
+                <a href="#">Webinars</a>
+            </div>
+        </div>
+
+        <a href="#">Customer Hub</a>
+        
+        <div style="margin-left: auto; display: flex; align-items: center;">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="#" class="download-btn" onclick="simulateDownload('InvonetPrime-Setup.exe')">Download ↗</a>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <h1>Download Invonet Prime</h1>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="logo-small">Invonet Prime</div>
+                <div class="version">Rel 6.2</div>
+                <div class="description">
+                    Edit Log is disabled by default. You can enable it based on your business requirements.
+                </div>
+                <a href="#" class="download-button-card" onclick="simulateDownload('InvonetPrime-6.2.exe')">Download ↓</a>
+            </div>
+
+            <div class="product-card">
+                <div class="logo-small">Invonet Prime <span style="color: #004d99; font-weight: bold;">Edit Log</span></div>
+                <div class="version">Rel 6.2</div>
+                <div class="description">
+                    Choose this to keep Edit Log permanently activated as per India's MCA compliance and for internal control.
+                    <a href="#" class="know-more">Know more ↗</a>
+                </div>
+                <a href="#" class="download-button-card" onclick="simulateDownload('InvonetPrime-EditLog-6.2.exe')">Download ↓</a>
+            </div>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div id="pricing-section">
+        <div class="container">
+            <h1>Invonet Prime Pricing Plans</h1>
+            <div style="font-size: 18px; color: #555; margin-bottom: 40px;">Select the best plan for your business needs.</div>
+
+            <div class="pricing-card-grid">
+                <div class="pricing-card">
+                    <h3>Silver Edition</h3>
+                    <div style="font-size: 16px; color: #777;">Single User License</div>
+                    <div class="price">
+                        ₹18,000 <small>+GST / Perpetual</small>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Single PC Usage</li>
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> All Core Accounting Features</li>
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Basic Support</li>
+                        <li><i class="fas fa-times-circle" style="color: #f44336;"></i> Multi-user Networking</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card" style="border-top: 5px solid #f58220;">
+                    <h3>Gold Edition</h3>
+                    <div style="font-size: 16px; color: #777;">Multi-User License</div>
+                    <div class="price">
+                        ₹54,000 <small>+GST / Perpetual</small>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Unlimited Users</li>
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Full Business Management Suite</li>
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Premium Support</li>
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Multi-user Networking</li>
+                    </ul>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Rental Plan</h3>
+                    <div style="font-size: 16px; color: #777;">Monthly Subscription</div>
+                    <div class="price">
+                        ₹600 <small>+GST / per month</small>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Single User Monthly Access</li>
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> All Core Accounting Features</li>
+                        <li><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Standard Support</li>
+                        <li><i class="fas fa-times-circle" style="color: #f44336;"></i> Long-term Ownership</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div style="position: fixed; bottom: 20px; right: 20px; background-color: #004d99; color: white; padding: 10px 15px; border-radius: 5px; cursor: pointer;">
+        Let's Chat!
+    </div>
+
+    <script>
+        function simulateDownload(filename) {
+            alert(filename + " की डाउनलोड प्रक्रिया शुरू हो रही है। (This is a simulated download.)");
+            const link = document.createElement('a');
+            link.href = 'data:text/plain;charset=utf-8,' + encodeURIComponent('This is a dummy file for ' + filename);
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+</body>
+</html>
